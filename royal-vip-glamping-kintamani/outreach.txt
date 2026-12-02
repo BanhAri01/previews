@@ -1,0 +1,11 @@
+Halo Kak, saya Ari dari Bangli 👋
+
+Saya sempat buatkan contoh website khusus untuk Royal VIP Glamping Kintamani, bisa dicoba langsung di sini:
+https://banhari01.github.io/previews/royal-vip-glamping-kintamani/
+
+Tujuannya biar kerja admin lebih ringan:
+• Tamu bisa langsung lihat foto, cek harga, dan pesan kamar lewat website
+• Admin tidak perlu catat data tamu satu per satu lagi — setiap ada yang pesan, datanya otomatis langsung tercatat rapi di Excel
+• Sudah ada pilihan bahasa Inggris untuk tamu luar negeri, dan bisa dibantu balas chat otomatis 24 jam
+
+Silakan dicoba dulu link-nya ya Kak. Kalau tertarik dipakai beneran untuk Royal VIP Glamping Kintamani, boleh kabari saya biar kita sesuaikan lagi 😊
